@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelVault - Portal de Jogos Indie</title>
+    <!-- Folha de estilos principal -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Folha de estilos específica para impressão -->
+    <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+
+    
+    <header class="cabecalho">
+        <div class="container">
+            <h1 class="logo">PixelVault</h1>
+            <nav aria-label="Navegação principal">
+                <ul class="menu">
+                    <li><a href="#apresentacao">Início</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#orcamento">Orçamento</a></li>
+                    <li><a href="#rodape">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção 1: Apresentação do tema -->
+        <section id="apresentacao" class="banner">
+            <div class="container">
+                <h2>Descubra os Melhores Jogos Independentes</h2>
+                <p>
+                    O PixelVault é um catálogo dedicado a divulgar jogos criados por estúdios independentes.
+                    Explore títulos de aventura, estratégia e plataforma, e simule o valor da sua próxima compra.
+                </p>
+            </div>
+        </section>
+
+        <!-- Seção 2: Conteúdo principal organizado em Grid -->
+        <section id="catalogo" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Jogos em Destaque</h2>
+
+                <div class="grade-jogos">
+                    <!-- Cartão 1 -->
+                    <article class="cartao">
+                        <span class="selo-destaque">Novo</span>
+                        <img
+                            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%232b2d42'/><circle cx='200' cy='100' r='45' fill='%23ef233c'/><text x='200' y='175' font-family='sans-serif' font-size='18' fill='white' text-anchor='middle'>Floresta Sombria</text></svg>"
+                            alt="Capa ilustrada do jogo Floresta Sombria com um círculo vermelho sobre fundo escuro"
+                        >
+                        <div class="cartao-corpo">
+                            <h3>Floresta Sombria</h3>
+                            <p>Aventura e exploração em um mundo misterioso cheio de enigmas antigos.</p>
+                            <p class="preco">R$ 35,00</p>
+                        </div>
+                    </article>
+
+                    <!-- Cartão 2 -->
+                    <article class="cartao">
+                        <span class="selo-destaque">Popular</span>
+                        <img
+                            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%231d3557'/><polygon points='200,45 250,135 150,135' fill='%234cc9f0'/><text x='200' y='175' font-family='sans-serif' font-size='18' fill='white' text-anchor='middle'>Horizonte Neon</text></svg>"
+                            alt="Capa ilustrada do jogo Horizonte Neon com um triângulo azul brilhante"
+                        >
+                        <div class="cartao-corpo">
+                            <h3>Horizonte Neon</h3>
+                            <p>Corrida futurista em alta velocidade com trilha sonora eletrônica retrô.</p>
+                            <p class="preco">R$ 45,00</p>
+                        </div>
+                    </article>
+
+                    <!-- Cartão 3 -->
+                    <article class="cartao">
+                        <img
+                            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%233a5a40'/><rect x='160' y='55' width='80' height='80' fill='%23a3b18a'/><text x='200' y='175' font-family='sans-serif' font-size='18' fill='white' text-anchor='middle'>Reino de Papel</text></svg>"
+                            alt="Capa ilustrada do jogo Reino de Papel com um quadrado verde claro centralizado"
+                        >
+                        <div class="cartao-corpo">
+                            <h3>Reino de Papel</h3>
+                            <p>Estratégia por turnos onde você constrói vilas e defende seu território.</p>
+                            <p class="preco">R$ 29,90</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="orcamento" class="secao fundo-claro">
+            <div class="container">
+                <h2 class="titulo-secao">Simulador de Orçamento</h2>
+                <p class="descricao-secao">
+                    Escolha o jogo desejado e a quantidade de cópias (para você ou para presentear amigos) para calcular o valor total.
+                </p>
+
+                <form id="form-orcamento" class="formulario-orcamento" novalidate>
+                    <div class="campo-grupo">
+                        <label for="jogo-escolhido">Selecione o jogo:</label>
+                        <select id="jogo-escolhido" name="jogo">
+                            <option value="">-- Escolha uma opção --</option>
+                            <option value="35.00">Floresta Sombria (R$ 35,00)</option>
+                            <option value="45.00">Horizonte Neon (R$ 45,00)</option>
+                            <option value="29.90">Reino de Papel (R$ 29,90)</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="quantidade">Quantidade de cópias:</label>
+                        <input
+                            type="number"
+                            id="quantidade"
+                            name="quantidade"
+                            min="1"
+                            max="20"
+                            placeholder="Ex: 2"
+                        >
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="cupom">Cupom de desconto (opcional - digite INDIE10):</label>
+                        <input
+                            type="text"
+                            id="cupom"
+                            name="cupom"
+                            placeholder="Digite INDIE10 para 10% de desconto"
+                        >
+                    </div>
+
+                    <div class="botoes-form">
+                        <button type="submit" class="btn-principal">Calcular Total</button>
+                        <button type="button" id="btn-limpar" class="btn-secundario">Limpar</button>
+                    </div>
+                </form>
+
+                
+                <div id="resultado-orcamento" class="caixa-resultado" aria-live="polite">
+                    Preencha os campos acima e clique em "Calcular Total".
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+    <footer id="rodape" class="rodape">
+        <div class="container">
+            <p><strong>PixelVault</strong> - Projeto Avaliativo de Introdução ao Desenvolvimento Web (UNEMAT)</p>
+            <p>Desenvolvido por: Cauã Freitas Ferreira</p>
+        </div>
+    </footer>
+
+    <!-- Arquivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
+// Seleciona os elementos do HTML que serão usados
+const formulario = document.getElementById("form-orcamento");
+const selectJogo = document.getElementById("jogo-escolhido");
+const inputQuantidade = document.getElementById("quantidade");
+const inputCupom = document.getElementById("cupom");
+const caixaResultado = document.getElementById("resultado-orcamento");
+const botaoLimpar = document.getElementById("btn-limpar");
+
+// Escuta o evento de envio (submit) do formulário
+formulario.addEventListener("submit", function (evento) {
+   
+    evento.preventDefault();
+
+    
+    const valorJogoTexto = selectJogo.value;
+    const quantidadeTexto = inputQuantidade.value;
+    const cupomDigitado = inputCupom.value.trim().toUpperCase();
+
+    // Validação 1: verifica se um jogo foi escolhido
+    if (valorJogoTexto === "") {
+        mostrarMensagem("Erro: Por favor, selecione um jogo da lista.", "erro");
+        return;
+    }
+
+    // Converte os textos para números
+    const precoUnitario = parseFloat(valorJogoTexto);
+    const quantidade = parseInt(quantidadeTexto);
+
+    
+    if (isNaN(quantidade) || quantidade < 1 || quantidade > 20) {
+        mostrarMensagem("Erro: Informe uma quantidade válida entre 1 e 20 cópias.", "erro");
+        return;
+    }
+
+    // Cálculo do valor bruto
+    let total = precoUnitario * quantidade;
+    let textoDesconto = "";
+
+    // Verifica se o cupom INDIE10 foi aplicado
+    if (cupomDigitado === "INDIE10") {
+        const desconto = total * 0.10;
+        total = total - desconto;
+        textoDesconto = " (com 10% de desconto do cupom INDIE10)";
+    } else if (cupomDigitado !== "") {
+        mostrarMensagem("Erro: Cupom inválido. Use INDIE10 ou deixe o campo em branco.", "erro");
+        return;
+    }
+
+    // Formata o valor final para o padrão brasileiro (ex: 70,00)
+    const totalFormatado = total.toFixed(2).replace(".", ",");
+
+    // Pega o nome do jogo selecionado no <select>
+    const nomeJogo = selectJogo.options[selectJogo.selectedIndex].text;
+
+    
+    mostrarMensagem(
+        "Resumo: " + quantidade + "x " + nomeJogo + " — Total: R$ " + totalFormatado + textoDesconto,
+        "sucesso"
+    );
+});
+
+// Escuta o clique no botão "Limpar" para resetar o formulário e a mensagem
+botaoLimpar.addEventListener("click", function () {
+    formulario.reset();
+    caixaResultado.textContent = 'Preencha os campos acima e clique em "Calcular Total".';
+    caixaResultado.className = "caixa-resultado";
+});
+
+
+function mostrarMensagem(texto, tipo) {
+    caixaResultado.textContent = texto;
+
+    if (tipo === "sucesso") {
+        caixaResultado.className = "caixa-resultado resultado-sucesso";
+    } else {
+        caixaResultado.className = "caixa-resultado resultado-erro";
+    }
+}
